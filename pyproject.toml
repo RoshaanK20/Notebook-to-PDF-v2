@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "notebook-to-pdf"
+version = "1.0.0"
+description = "Convert Jupyter notebooks to PDFs while preserving outputs and embedding local images."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+dependencies = [
+    "nbconvert[webpdf]>=7.16,<8",
+    "tqdm>=4.66,<5",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8,<9",
+    "matplotlib>=3.8,<4",
+]
+web = [
+    "streamlit>=1.52,<2",
+    "requests>=2.32,<3",
+]
+
+[project.scripts]
+notebook-to-pdf = "notebook_to_pdf.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
