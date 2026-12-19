@@ -4,6 +4,13 @@ Convert Jupyter notebooks and their saved outputs into clean PDFs without copyin
 
 The converter preserves saved notebook outputs, embeds local images used in Markdown, and writes PDFs to a `PDFs` folder beside the notebooks. It does not execute your lab notebooks.
 
+## Version history
+
+This is **V2**, building on the original [V1 command-line project](https://github.com/furqanhussayn/notebook_to_pdf).
+
+- **V1:** Convert notebooks from the command line, with batch selection, recursive folder search, watch mode, smart overwriting, and support for saved outputs and local Markdown images.
+- **V2:** Keeps the V1 converter and adds a Streamlit web app. Upload one or more notebooks or provide a public direct notebook link or shared Colab link, then download PDFs individually or together as a ZIP.
+
 ## Requirements
 
 - Python 3.9 or newer
