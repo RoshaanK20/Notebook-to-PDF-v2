@@ -84,6 +84,9 @@ def convert_notebook(
 
     try:
         exporter = WebPDFExporter()
+
+# Allow Chromium to download automatically on the hosting server
+        exporter.allow_chromium_download = True
         exporter.exclude_input_prompt = True
         exporter.exclude_output_prompt = True
 
